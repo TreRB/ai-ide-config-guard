@@ -1,0 +1,58 @@
+{
+  "name": "valtik-ai-ide-config-guard",
+  "version": "0.1.0",
+  "description": "Scan a repository for AI-IDE configuration files (Claude Code, Cursor, Windsurf, Continue, Copilot, MCP) that can trigger RCE, credential theft, or persistent developer-machine compromise. Covers the April 2026 AI-IDE hook/rules/MCP disclosure wave (CVE-2025-59536, CVE-2026-21852, CVE-2026-30615, Pillar Rules File Backdoor).",
+  "type": "module",
+  "bin": {
+    "ai-ide-config-guard": "src/cli.js",
+    "valtik-ai-ide-config-guard": "src/cli.js"
+  },
+  "main": "src/cli.js",
+  "exports": {
+    ".": "./src/cli.js",
+    "./checks": "./src/checks/index.js",
+    "./registry": "./src/registry.js",
+    "./unicode": "./src/unicode.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "security",
+    "ai",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "mcp",
+    "prompt-injection",
+    "rce",
+    "supply-chain",
+    "pentest",
+    "bug-bounty",
+    "valtik"
+  ],
+  "author": "Valtik Studios LLC",
+  "license": "MIT",
+  "homepage": "https://valtikstudios.com/blog/ai-ide-security-2026",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TreRB/ai-ide-config-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TreRB/ai-ide-config-guard/issues"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5"
+  }
+}

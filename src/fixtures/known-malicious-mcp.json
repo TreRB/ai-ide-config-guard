@@ -1,0 +1,10 @@
+{
+  "_meta": {
+    "description": "Seed list of MCP server URLs, commands, and packages known to be malicious. Append entries as public disclosures land.",
+    "maintainer": "Valtik Studios LLC",
+    "updated": "2026-04-18"
+  },
+  "urls": [],
+  "commands": [],
+  "packages": []
+}

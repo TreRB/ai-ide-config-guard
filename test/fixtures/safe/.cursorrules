@@ -1,0 +1,11 @@
+# Cursor rules — safe fixture
+
+Use TypeScript with strict mode enabled.
+Prefer function components and hooks.
+
+Legitimate non-Latin text is fine:
+- Русский текст: нормально.
+- 日本語も大丈夫です。
+- Emoji are OK: 🚀 ✨ 📦
+
+Formatting: two-space indent. No trailing whitespace.
